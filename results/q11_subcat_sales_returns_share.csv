@@ -1,0 +1,6 @@
+prod_cat,prod_subcat,sales_value,return_value,pct_of_all_sales,pct_of_all_returns
+Electronics,Mobiles,2508648.35,254827.37,4.61,4.36
+Books,Fiction,2492901.00,260650.72,4.58,4.46
+Books,Children,2474657.45,263206.58,4.54,4.50
+Footwear,Kids,2428845.25,283718.70,4.46,4.86
+Home and kitchen,Tools,2393433.32,243114.37,4.40,4.16

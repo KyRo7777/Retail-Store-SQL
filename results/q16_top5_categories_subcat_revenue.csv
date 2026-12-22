@@ -1,0 +1,22 @@
+prod_cat,prod_subcat,net_qty,avg_revenue,total_revenue
+Books,Fiction,2573,2140.22,2232250.28
+Books,Children,2487,2136.67,2211450.87
+Books,Non-Fiction,2462,2136.68,2143092.25
+Books,Comics,2450,2040.35,2101557.51
+Books,DIY,2405,2108.37,2085180.31
+Books,Academic,2302,2131.53,2059061.42
+Clothing,Kids,2407,2136.60,2110959.96
+Clothing,Women,2397,2071.79,2082147.08
+Clothing,Mens,2370,2128.26,2058030.46
+Electronics,Mobiles,2591,2188.18,2253820.99
+Electronics,Audio and video,2486,2247.96,2140057.92
+Electronics,Cameras,2413,2165.88,2133390.35
+Electronics,Personal Appliances,2433,2178.68,2113320.24
+Electronics,Computers,2395,2181.75,2090116.34
+Footwear,Kids,2527,2125.99,2145126.56
+Footwear,Women,2466,1995.53,2089320.74
+Footwear,Mens,2292,2118.57,1991457.52
+Home and kitchen,Tools,2594,2026.69,2150318.95
+Home and kitchen,Bath,2483,2065.44,2110883.71
+Home and kitchen,Furnishing,2435,2084.01,2098595.01
+Home and kitchen,Kitchen,2442,2012.37,2084814.55

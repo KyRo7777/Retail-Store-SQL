@@ -1,0 +1,27 @@
+
+=== Summary ===
+              status               | checks 
+-----------------------------------+--------
+ DIFFERS                           |      4
+ DIFFERS (guide used the raw file) |      9
+ MATCH                             |     45
+(3 rows)
+
+=== Checks that do not match ===
+ id  |                                      check_name                                      | guide_value | live_clean | live_raw  |              status               
+-----+--------------------------------------------------------------------------------------+-------------+------------+-----------+-----------------------------------
+ A10 | Negative-qty rows                                                                    |        2177 |   2164.000 |  2177.000 | DIFFERS (guide used the raw file)
+ A11 | Return rows that have a sale with the same transaction_id                            |        2175 |   2162.000 |  2175.000 | DIFFERS (guide used the raw file)
+ A12 | transaction_ids that appear in exactly 2 rows                                        |        2175 |   1953.000 |  1942.000 | DIFFERS
+ A13 | transaction_ids that appear in 3 or more rows (guide: none)                          |           0 |    104.000 |   115.000 | DIFFERS
+ A21 | Rows kept by the two-column product join                                             |       23053 |  23040.000 | 23053.000 | DIFFERS (guide used the raw file)
+ A22 | Rows produced by a one-column join (subcategory only)                                |       57166 |  57132.000 | 57166.000 | DIFFERS (guide used the raw file)
+ B02 | Returns, million rupees                                                              |        -5.9 |     -5.843 |    -5.874 | DIFFERS (guide used the raw file)
+ B03 | Returns as % of gross                                                                |        10.8 |     10.729 |    10.787 | DIFFERS (guide used the raw file)
+ B08 | e-Shop transactions                                                                  |        9311 |   9304.000 |  9311.000 | DIFFERS (guide used the raw file)
+ B22 | Bags return rate (return rows / sale rows), %                                        |        11.7 |     11.627 |    11.683 | DIFFERS (guide used the raw file)
+ B23 | Electronics return rate (return rows / sale rows), %                                 |         9.2 |      9.142 |     9.208 | DIFFERS (guide used the raw file)
+ B29 | Median age, completed years                                                          |          33 |     32.000 |    32.000 | DIFFERS
+ B34 | e-Shop revenue as a share of the three other channels combined (guide: "as much as") |         1.0 |      0.690 |     0.689 | DIFFERS
+(13 rows)
+

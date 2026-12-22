@@ -1,0 +1,8 @@
+                                                   test  statistic          dof  p_value  guide_p
+           chi-square, store type x category (all rows)   8.675873    15.000000 0.893846     0.90
+Welch t-test, male vs female purchase value (sale rows)  -0.319949 20807.548331 0.749010     0.75
+
+206 of 206 pandas-vs-SQL comparisons equal; largest absolute difference 0.0483309
+Empty DataFrame
+Columns: [check, pandas, sql, abs_diff, ok]
+Index: []

@@ -1,0 +1,7 @@
+prod_cat,avg_revenue_per_sale,overall_avg,above_average
+Clothing,2643.68,2608.44,t
+Electronics,2640.69,2608.44,t
+Books,2622.09,2608.44,t
+Bags,2617.96,2608.44,t
+Footwear,2575.56,2608.44,f
+Home and kitchen,2543.67,2608.44,f

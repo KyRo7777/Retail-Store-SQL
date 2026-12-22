@@ -1,0 +1,207 @@
+check,pandas,sql,abs_diff,ok
+raw rows,23053.0,23053.0,0.0,True
+rows after dedup,23040.0,23040.0,0.0,True
+duplicates removed,13.0,13.0,0.0,True
+return rows,2164.0,2164.0,0.0,True
+orphan returns,2.0,2.0,0.0,True
+one-column join rows (raw),57166.0,57166.0,0.0,True
+tax rule violations,0.0,0.0,0.0,True
+amount rule violations,0.0,0.0,0.0,True
+ids with 3+ rows,104.0,104.0,0.0,True
+gross sales,54453885.07000001,54453885.07,7.450580596923828e-09,True
+returns,-5842590.26,-5842590.26,0.0,True
+net revenue,48611294.809999995,48611294.81,7.450580596923828e-09,True
+net by year [2011],14743414.0,14743414.0,0.0,True
+net by year [2012],15918257.0,15918257.0,0.0,True
+net by year [2013],15713982.0,15713982.0,0.0,True
+net by year [2014],2235643.0,2235643.0,0.0,True
+net by channel [Flagship store],9721596.625,9721596.625,0.0,True
+net by channel [MBR],9674941.315,9674941.315,0.0,True
+net by channel [TeleShop],9372133.745,9372133.745,0.0,True
+net by channel [e-Shop],19842623.125,19842623.125,0.0,True
+net by category [Bags],4126341.83,4126341.83,0.0,True
+net by category [Books],12832592.63,12832592.63,0.0,True
+net by category [Clothing],6251137.49,6251137.49,0.0,True
+net by category [Electronics],10730705.83,10730705.83,0.0,True
+net by category [Footwear],6225904.815,6225904.815,0.0,True
+net by category [Home and kitchen],8444612.215,8444612.215,0.0,True
+net by subcategory [Bags / Mens],2124756.985,2124756.985,0.0,True
+net by subcategory [Bags / Women],2001584.845,2001584.845,0.0,True
+net by subcategory [Books / Academic],2059061.42,2059061.42,0.0,True
+net by subcategory [Books / Children],2211450.865,2211450.865,0.0,True
+net by subcategory [Books / Comics],2101557.51,2101557.51,0.0,True
+net by subcategory [Books / DIY],2085180.305,2085180.305,0.0,True
+net by subcategory [Books / Fiction],2232250.28,2232250.28,0.0,True
+net by subcategory [Books / Non-Fiction],2143092.25,2143092.25,0.0,True
+net by subcategory [Clothing / Kids],2110959.955,2110959.955,0.0,True
+net by subcategory [Clothing / Mens],2058030.455,2058030.455,0.0,True
+net by subcategory [Clothing / Women],2082147.08,2082147.08,0.0,True
+net by subcategory [Electronics / Audio and video],2140057.92,2140057.92,0.0,True
+net by subcategory [Electronics / Cameras],2133390.35,2133390.35,0.0,True
+net by subcategory [Electronics / Computers],2090116.34,2090116.34,0.0,True
+net by subcategory [Electronics / Mobiles],2253820.985,2253820.985,0.0,True
+net by subcategory [Electronics / Personal Appliances],2113320.235,2113320.235,0.0,True
+net by subcategory [Footwear / Kids],2145126.555,2145126.555,0.0,True
+net by subcategory [Footwear / Mens],1991457.52,1991457.52,0.0,True
+net by subcategory [Footwear / Women],2089320.74,2089320.74,0.0,True
+net by subcategory [Home and kitchen / Bath],2110883.71,2110883.71,0.0,True
+net by subcategory [Home and kitchen / Furnishing],2098595.005,2098595.005,0.0,True
+net by subcategory [Home and kitchen / Kitchen],2084814.55,2084814.55,0.0,True
+net by subcategory [Home and kitchen / Tools],2150318.95,2150318.95,0.0,True
+sales qty by channel [Flagship store],12460.0,12460.0,0.0,True
+sales qty by channel [MBR],12581.0,12581.0,0.0,True
+sales qty by channel [TeleShop],12225.0,12225.0,0.0,True
+sales qty by channel [e-Shop],25435.0,25435.0,0.0,True
+sale transactions by channel [Flagship store],4145.0,4145.0,0.0,True
+sale transactions by channel [MBR],4210.0,4210.0,0.0,True
+sale transactions by channel [TeleShop],4092.0,4092.0,0.0,True
+sale transactions by channel [e-Shop],8429.0,8429.0,0.0,True
+return rate rows % [Bags],11.626607043040806,11.63,0.003392956959194393,True
+return rate rows % [Books],10.57236602260299,10.57,0.0023660226029900144,True
+return rate rows % [Clothing],10.612855007473842,10.61,0.0028550074738422637,True
+return rate rows % [Electronics],9.141583054626533,9.14,0.0015830546265327428,True
+return rate rows % [Footwear],10.635155096011816,10.64,0.004844903988184157,True
+return rate rows % [Home and kitchen],10.557341907824224,10.56,0.0026580921757766163,True
+return rate value % [Bags],11.896763209719309,11.9,0.0032367902806917925,True
+return rate value % [Books],10.790617856001573,10.79,0.0006178560015737133,True
+return rate value % [Clothing],11.638421432431674,11.64,0.0015785675683268607,True
+return rate value % [Electronics],9.395639777952724,9.4,0.004360222047276707,True
+return rate value % [Footwear],10.734848435638678,10.73,0.004848435638677984,True
+return rate value % [Home and kitchen],11.04342331910202,11.04,0.003423319102020983,True
+monthly net revenue [2011-01],337307.88,337307.88,0.0,True
+monthly net revenue [2011-02],1087283.53,1087283.54,0.010000000009313226,True
+monthly net revenue [2011-03],1376537.18,1376537.18,0.0,True
+monthly net revenue [2011-04],1379838.92,1379838.92,0.0,True
+monthly net revenue [2011-05],1174157.53,1174157.53,0.0,True
+monthly net revenue [2011-06],1226771.0,1226771.0,0.0,True
+monthly net revenue [2011-07],1310933.32,1310933.33,0.010000000009313226,True
+monthly net revenue [2011-08],1230637.4,1230637.4,0.0,True
+monthly net revenue [2011-09],1437136.48,1437136.48,0.0,True
+monthly net revenue [2011-10],1399860.41,1399860.41,0.0,True
+monthly net revenue [2011-11],1450866.1,1450866.11,0.010000000009313226,True
+monthly net revenue [2011-12],1332084.13,1332084.13,0.0,True
+monthly net revenue [2012-01],1207435.71,1207435.71,0.0,True
+monthly net revenue [2012-02],1306702.28,1306702.28,0.0,True
+monthly net revenue [2012-03],1440357.56,1440357.56,0.0,True
+monthly net revenue [2012-04],1214127.59,1214127.59,0.0,True
+monthly net revenue [2012-05],1351648.16,1351648.16,0.0,True
+monthly net revenue [2012-06],1295998.14,1295998.15,0.010000000009313226,True
+monthly net revenue [2012-07],1246654.37,1246654.37,0.0,True
+monthly net revenue [2012-08],1325005.5,1325005.5,0.0,True
+monthly net revenue [2012-09],1320331.35,1320331.35,0.0,True
+monthly net revenue [2012-10],1413123.72,1413123.73,0.010000000009313226,True
+monthly net revenue [2012-11],1379593.6,1379593.61,0.010000000009313226,True
+monthly net revenue [2012-12],1417278.52,1417278.53,0.010000000009313226,True
+monthly net revenue [2013-01],1378639.99,1378639.99,0.0,True
+monthly net revenue [2013-02],1194731.52,1194731.53,0.010000000009313226,True
+monthly net revenue [2013-03],1465626.7,1465626.7,0.0,True
+monthly net revenue [2013-04],1276018.64,1276018.64,0.0,True
+monthly net revenue [2013-05],1286049.83,1286049.83,0.0,True
+monthly net revenue [2013-06],1254308.7,1254308.71,0.010000000009313226,True
+monthly net revenue [2013-07],1226628.46,1226628.46,0.0,True
+monthly net revenue [2013-08],1397714.5,1397714.5,0.0,True
+monthly net revenue [2013-09],1339146.18,1339146.19,0.010000000009313226,True
+monthly net revenue [2013-10],1368587.8,1368587.81,0.010000000009313226,True
+monthly net revenue [2013-11],1269408.53,1269408.53,0.0,True
+monthly net revenue [2013-12],1257120.93,1257120.93,0.0,True
+monthly net revenue [2014-01],1500564.58,1500564.59,0.010000000009313226,True
+monthly net revenue [2014-02],735078.04,735078.05,0.010000000009313226,True
+month-on-month growth % [2011-02],222.34,222.34,0.0,True
+month-on-month growth % [2011-03],26.6,26.6,0.0,True
+month-on-month growth % [2011-04],0.24,0.24,0.0,True
+month-on-month growth % [2011-05],-14.91,-14.91,0.0,True
+month-on-month growth % [2011-06],4.48,4.48,0.0,True
+month-on-month growth % [2011-07],6.86,6.86,0.0,True
+month-on-month growth % [2011-08],-6.13,-6.13,0.0,True
+month-on-month growth % [2011-09],16.78,16.78,0.0,True
+month-on-month growth % [2011-10],-2.59,-2.59,0.0,True
+month-on-month growth % [2011-11],3.64,3.64,0.0,True
+month-on-month growth % [2011-12],-8.19,-8.19,0.0,True
+month-on-month growth % [2012-01],-9.36,-9.36,0.0,True
+month-on-month growth % [2012-02],8.22,8.22,0.0,True
+month-on-month growth % [2012-03],10.23,10.23,0.0,True
+month-on-month growth % [2012-04],-15.71,-15.71,0.0,True
+month-on-month growth % [2012-05],11.33,11.33,0.0,True
+month-on-month growth % [2012-06],-4.12,-4.12,0.0,True
+month-on-month growth % [2012-07],-3.81,-3.81,0.0,True
+month-on-month growth % [2012-08],6.28,6.28,0.0,True
+month-on-month growth % [2012-09],-0.35,-0.35,0.0,True
+month-on-month growth % [2012-10],7.03,7.03,0.0,True
+month-on-month growth % [2012-11],-2.37,-2.37,0.0,True
+month-on-month growth % [2012-12],2.73,2.73,0.0,True
+month-on-month growth % [2013-01],-2.73,-2.73,0.0,True
+month-on-month growth % [2013-02],-13.34,-13.34,0.0,True
+month-on-month growth % [2013-03],22.67,22.67,0.0,True
+month-on-month growth % [2013-04],-12.94,-12.94,0.0,True
+month-on-month growth % [2013-05],0.79,0.79,0.0,True
+month-on-month growth % [2013-06],-2.47,-2.47,0.0,True
+month-on-month growth % [2013-07],-2.21,-2.21,0.0,True
+month-on-month growth % [2013-08],13.95,13.95,0.0,True
+month-on-month growth % [2013-09],-4.19,-4.19,0.0,True
+month-on-month growth % [2013-10],2.2,2.2,0.0,True
+month-on-month growth % [2013-11],-7.25,-7.25,0.0,True
+month-on-month growth % [2013-12],-0.97,-0.97,0.0,True
+month-on-month growth % [2014-01],19.37,19.37,0.0,True
+month-on-month growth % [2014-02],-51.01,-51.01,0.0,True
+customers by gender [F],2753.0,2753.0,0.0,True
+customers by gender [M],2892.0,2892.0,0.0,True
+customers by gender [Unknown],2.0,2.0,0.0,True
+customers by city [1],551.0,551.0,0.0,True
+customers by city [10],558.0,558.0,0.0,True
+customers by city [2],564.0,564.0,0.0,True
+customers by city [3],595.0,595.0,0.0,True
+customers by city [4],582.0,582.0,0.0,True
+customers by city [5],586.0,586.0,0.0,True
+customers by city [6],526.0,526.0,0.0,True
+customers by city [7],575.0,575.0,0.0,True
+customers by city [8],562.0,562.0,0.0,True
+customers by city [9],546.0,546.0,0.0,True
+customers by city [Unknown],2.0,2.0,0.0,True
+age min,21.0,21.0,0.0,True
+age max,44.0,44.0,0.0,True
+age median (completed years),32.0,32.0,0.0,True
+customers with more than 10 purchases,6.0,6.0,0.0,True
+customers by age band [21-24],944.0,944.0,0.0,True
+customers by age band [25-35],2710.0,2710.0,0.0,True
+customers by age band [36-44],1993.0,1993.0,0.0,True
+"Q12 net revenue, age 25-35, last 30 days",385940.03500000003,385940.04,0.004999999946448952,True
+"Q13 return value by category, last 3 months [Bags]",28657.07,28657.07,0.0,True
+"Q13 return value by category, last 3 months [Books]",134408.885,134408.89,0.005000000004656613,True
+"Q13 return value by category, last 3 months [Clothing]",90337.065,90337.07,0.005000000004656613,True
+"Q13 return value by category, last 3 months [Electronics]",86669.56999999999,86669.57,1.4551915228366852e-11,True
+"Q13 return value by category, last 3 months [Footwear]",62289.955,62289.96,0.004999999997380655,True
+"Q13 return value by category, last 3 months [Home and kitchen]",104337.41500000001,104337.42,0.004999999990104698,True
+Q15 average revenue per sale row [Bags],2617.959946897708,2617.96,5.310229198585148e-05,True
+Q15 average revenue per sale row [Books],2622.0928909952604,2622.09,0.002890995260258933,True
+Q15 average revenue per sale row [Clothing],2643.6835949177876,2643.68,0.0035949177877228067,True
+Q15 average revenue per sale row [Electronics],2640.6858840579707,2640.69,0.004115942029329744,True
+Q15 average revenue per sale row [Footwear],2575.5611761447562,2575.56,0.0011761447563003458,True
+Q15 average revenue per sale row [Home and kitchen],2543.6655868167204,2543.67,0.004413183279666555,True
+Q17 best customer net spend per city [1],27674.725000000002,27674.73,0.004999999997380655,True
+Q17 best customer net spend per city [10],33954.44,33954.44,0.0,True
+Q17 best customer net spend per city [2],35861.67,35861.67,0.0,True
+Q17 best customer net spend per city [3],30512.364999999998,30512.37,0.005000000001018634,True
+Q17 best customer net spend per city [4],28269.215,28269.22,0.005000000001018634,True
+Q17 best customer net spend per city [5],32401.915,32401.92,0.004999999997380655,True
+Q17 best customer net spend per city [6],31336.695,31336.7,0.005000000001018634,True
+Q17 best customer net spend per city [7],31969.86,31969.86,0.0,True
+Q17 best customer net spend per city [8],33158.84,33158.84,0.0,True
+Q17 best customer net spend per city [9],41510.43,41510.43,0.0,True
+RFM customers per segment [At-risk],944.0,944.0,0.0,True
+RFM customers per segment [Champions],1209.0,1209.0,0.0,True
+RFM customers per segment [Lost],1259.0,1259.0,0.0,True
+RFM customers per segment [Loyal],462.0,462.0,0.0,True
+RFM customers per segment [Potential],1632.0,1632.0,0.0,True
+RFM net spend per segment [At-risk],9734483.0,9734483.0,0.0,True
+RFM net spend per segment [Champions],16360718.0,16360718.0,0.0,True
+RFM net spend per segment [Lost],5758309.0,5758309.0,0.0,True
+RFM net spend per segment [Loyal],6055980.0,6055980.0,0.0,True
+RFM net spend per segment [Potential],10701805.0,10701805.0,0.0,True
+cohort cells compared,737.0,737.0,0.0,True
+cohort cells with different customer count,0.0,0.0,0.0,True
+chi-square statistic,8.675873213964424,8.6759,2.678603557626502e-05,True
+chi-square degrees of freedom,15.0,15.0,0.0,True
+Welch t,-0.31994929577337017,-0.3199,4.929577337015045e-05,True
+Welch df,20807.548330901845,20807.5,0.04833090184547473,True
+male mean purchase,2604.1423179611647,2604.14,0.002317961164862936,True
+female mean purchase,2612.8464858211896,2612.85,0.0035141788102919236,True

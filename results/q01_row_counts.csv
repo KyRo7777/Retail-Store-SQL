@@ -1,0 +1,5 @@
+item,n
+customer,5647
+transactions (after dedup),23040
+prod_cat_info,23
+return transactions (qty < 0),2164

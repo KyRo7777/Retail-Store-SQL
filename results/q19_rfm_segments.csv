@@ -1,0 +1,6 @@
+segment,customers,pct_customers,avg_recency_days,avg_frequency,avg_net_spend,total_net_spend,pct_of_revenue
+Champions,1209,22.0,74,5.80,13532,16360718,33.7
+Potential,1632,29.6,133,2.87,6557,10701805,22.0
+At-risk,944,17.1,440,4.45,10312,9734483,20.0
+Loyal,462,8.4,210,5.46,13108,6055980,12.5
+Lost,1259,22.9,586,1.95,4574,5758309,11.8

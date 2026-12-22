@@ -1,0 +1,25 @@
+store_type,prod_cat,rows,net_revenue
+Flagship store,Bags,389,870549
+Flagship store,Books,1222,2493678
+Flagship store,Clothing,584,1194423
+Flagship store,Electronics,996,2215136
+Flagship store,Footwear,574,1234807
+Flagship store,Home and kitchen,810,1713004
+MBR,Bags,418,848679
+MBR,Books,1224,2496039
+MBR,Clothing,626,1287686
+MBR,Electronics,952,2107970
+MBR,Footwear,609,1112164
+MBR,Home and kitchen,831,1822404
+TeleShop,Bags,410,789181
+TeleShop,Books,1174,2545714
+TeleShop,Clothing,576,1241834
+TeleShop,Electronics,948,1978457
+TeleShop,Footwear,599,1235719
+TeleShop,Home and kitchen,794,1581227
+e-Shop,Bags,780,1617933
+e-Shop,Books,2446,5297161
+e-Shop,Clothing,1174,2527194
+e-Shop,Electronics,1999,4429143
+e-Shop,Footwear,1214,2643215
+e-Shop,Home and kitchen,1691,3327977

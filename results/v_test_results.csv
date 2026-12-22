@@ -1,0 +1,59 @@
+id,area,check_name,guide_value,live_clean,live_raw,status,note
+A01,Rows,Transactions.csv rows loaded,23053,23053.000,23053.000,MATCH,Raw file row count
+A02,Rows,Customer.csv rows loaded,5647,5647.000,5647.000,MATCH,
+A03,Rows,prod_cat_info.csv rows loaded,23,23.000,23.000,MATCH,
+A04,Dates,Rows with dd-mm-yyyy dates,13929,13929.000,13929.000,MATCH,"Counted on the raw text, duplicates included"
+A05,Dates,Rows with d/m/yyyy dates,9124,9124.000,9124.000,MATCH,"Counted on the raw text, duplicates included"
+A06,Dates,First transaction date (yyyymmdd),20110125,20110125.000,20110125.000,MATCH,25 Jan 2011
+A07,Dates,Last transaction date (yyyymmdd),20140228,20140228.000,20140228.000,MATCH,28 Feb 2014 (2014 has only Jan and Feb)
+A08,Duplicates,Exact duplicate rows removed,13,13.000,,MATCH,
+A09,Duplicates,Row count after dedup (guide section 5A),23040,23040.000,,MATCH,
+A10,Returns,Negative-qty rows,2177,2164.000,2177.000,DIFFERS (guide used the raw file),The guide counts the raw file; 13 duplicated rows were returns
+A11,Returns,Return rows that have a sale with the same transaction_id,2175,2162.000,2175.000,DIFFERS (guide used the raw file),"Guide row 3 says ""2,175 transaction_ids appear twice"". It is really the number of return rows that have a sale (2,177 - 2 orphans); see A12"
+A12,Returns,transaction_ids that appear in exactly 2 rows,2175,1953.000,1942.000,DIFFERS,"Guide wording is wrong: ids repeat 2, 3 or even 4 times (see A13 and A14), so ""appear twice"" does not hold"
+A13,Returns,transaction_ids that appear in 3 or more rows (guide: none),0,104.000,115.000,DIFFERS,The guide implies an id is used at most twice (a sale and its return); several ids are reused by different sales
+A14,Returns,Orphan returns (return id with no positive row),2,2.000,2.000,MATCH,Both are February 2014 returns
+A15,Integrity,Tax rule violations: ABS(tax - 0.105*qty*rate) > 0.01,0,0.000,0.000,MATCH,
+A16,Integrity,Amount rule violations: ABS(ABS(total_amt) - (ABS(qty*rate) + tax)) > 0.01,0,0.000,0.000,MATCH,
+A17,Nulls,Customers with blank gender,2,2.000,2.000,MATCH,
+A18,Nulls,Customers with blank city_code,2,2.000,2.000,MATCH,
+A19,Joins,Orphan customers (transactions with no customer),0,0.000,0.000,MATCH,
+A20,Joins,Orphan products (two-column join),0,0.000,0.000,MATCH,
+A21,Joins,Rows kept by the two-column product join,23053,23040.000,23053.000,DIFFERS (guide used the raw file),Every row survives the join; the guide count is the raw file
+A22,Joins,Rows produced by a one-column join (subcategory only),57166,57132.000,57166.000,DIFFERS (guide used the raw file),Fan-out: the row count more than doubles
+A23,Reconcile,"Net - (gross + returns), rupees",0,0.000,0.000,MATCH,
+B01,Revenue,"Gross sales, million rupees",54.5,54.454,54.454,MATCH,
+B02,Revenue,"Returns, million rupees",-5.9,-5.843,-5.874,DIFFERS (guide used the raw file),Guide figure includes the 13 duplicated rows
+B03,Revenue,Returns as % of gross,10.8,10.729,10.787,DIFFERS (guide used the raw file),Guide figure includes the 13 duplicated rows
+B04,Revenue,"Net revenue, million rupees",48.6,48.611,48.580,MATCH,
+B05,Trend,"Net revenue 2011, million rupees",14.7,14.743,14.732,MATCH,
+B06,Trend,"Net revenue 2012, million rupees",15.9,15.918,15.904,MATCH,
+B07,Trend,"Net revenue 2013, million rupees",15.7,15.714,15.709,MATCH,
+B08,Channel,e-Shop transactions,9311,9304.000,9311.000,DIFFERS (guide used the raw file),Guide figure includes duplicated rows
+B09,Channel,"e-Shop net revenue, million rupees",19.8,19.843,19.825,MATCH,
+B10,Channel,"Flagship store net revenue, million rupees",9.7,9.722,9.716,MATCH,
+B11,Channel,"MBR net revenue, million rupees",9.7,9.675,9.674,MATCH,
+B12,Channel,"TeleShop net revenue, million rupees",9.4,9.372,9.365,MATCH,
+B13,Category,"Books net revenue, million rupees",12.8,12.833,12.823,MATCH,
+B14,Category,"Electronics net revenue, million rupees",10.7,10.731,10.722,MATCH,
+B15,Category,"Home and kitchen net revenue, million rupees",8.4,8.445,8.439,MATCH,
+B16,Category,"Bags net revenue, million rupees (lowest)",4.1,4.126,4.125,MATCH,Bags are indeed last of the six categories
+B17,Subcategory,"Electronics - Mobiles net revenue, million rupees",2.25,2.254,2.249,MATCH,
+B18,Subcategory,"Books - Fiction net revenue, million rupees",2.23,2.232,2.232,MATCH,
+B19,Subcategory,"Books - Children net revenue, million rupees",2.21,2.211,2.211,MATCH,
+B20,Subcategory,"Home and kitchen - Tools net revenue, million rupees",2.15,2.150,2.150,MATCH,
+B21,Subcategory,"Footwear - Kids net revenue, million rupees",2.15,2.145,2.145,MATCH,
+B22,Returns,"Bags return rate (return rows / sale rows), %",11.7,11.627,11.683,DIFFERS (guide used the raw file),"Formula from the guide: returns / sales, counted in rows"
+B23,Returns,"Electronics return rate (return rows / sale rows), %",9.2,9.142,9.208,DIFFERS (guide used the raw file),"Formula from the guide: returns / sales, counted in rows"
+B24,Customers,Male customers,2892,2892.000,2892.000,MATCH,
+B25,Customers,Female customers,2753,2753.000,2753.000,MATCH,
+B26,Customers,Customers in the biggest city (city_code 3),595,595.000,595.000,MATCH,City 3 is the largest of the 10
+B27,Customers,"Youngest customer, age in completed years on 28 Feb 2014",21,21.000,21.000,MATCH,
+B28,Customers,"Oldest customer, age in completed years on 28 Feb 2014",44,44.000,44.000,MATCH,
+B29,Customers,"Median age, completed years",33,32.000,32.000,DIFFERS,"In completed years the median is 32; it only reaches 33 as exact (fractional) age, see B30"
+B30,Customers,"Median age, fractional years (days / 365.25), rounded to a whole year",33,33.000,33.000,MATCH,
+B31,Loyalty,Customers with more than 10 purchase transactions,6,6.000,6.000,MATCH,
+B32,Spend,"Average male purchase value, rupees (sale rows)",2604,2604.142,2604.142,MATCH,
+B33,Spend,"Average female purchase value, rupees (sale rows)",2613,2612.846,2612.846,MATCH,
+B34,Recommendation,"e-Shop revenue as a share of the three other channels combined (guide: ""as much as"")",1.0,0.690,0.689,DIFFERS,The guide recommendation overstates it: e-Shop is about 2x each channel but only about 69 percent of the three together
+B35,Recommendation,"Value of 1 percentage point of return rate, million rupees (guide: about 0.5)",0.5,0.545,0.545,MATCH,1 percent of gross sales
