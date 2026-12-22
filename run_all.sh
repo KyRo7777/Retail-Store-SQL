@@ -2,6 +2,7 @@
 # Rebuilds everything from the three CSV files. Needs PostgreSQL 16 (psql on the path) and an empty database named retail:
 #   createdb retail && ./run_all.sh
 set -e
+export PGOPTIONS="-c client_min_messages=warning"
 cd "$(dirname "$0")"
 psql -q -d retail -f 01_schema.sql
 psql -q -d retail -f 02_clean.sql

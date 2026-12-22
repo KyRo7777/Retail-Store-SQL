@@ -160,4 +160,5 @@ stat.to_csv('checks/results/statistical_tests.csv', index=False)
 pd.set_option('display.width', 200)
 print(stat.to_string(index=False))
 print(f'\n{int(res.ok.sum())} of {len(res)} pandas-vs-SQL comparisons equal; largest absolute difference {res.abs_diff.max():.6g}')
-print(res[~res.ok].to_string(index=False))
+bad = res[~res.ok]
+print("no mismatches" if bad.empty else bad.to_string(index=False))

@@ -86,7 +86,7 @@ s2 = rfm.sort_values('customers')
 bb = b2.barh(s2.segment, s2.pct_customers, color=BLUE); lab(b2, bb, lambda v: f'{v:.1f}%', horizontal=True)
 b2.set_title('RFM segments: % of customers'); b2.set_xlim(0, s2.pct_customers.max() * 1.2)
 bb = c2.barh(s2.segment, s2.avg_net_spend, color=GREEN); lab(c2, bb, lambda v: f'{v:,.0f}', horizontal=True)
-c2.set_title('RFM segments: average net spend, rupees'); c2.xaxis.set_major_formatter(FuncFormatter(lambda x, _: f'{x/1000:.0f}k')); c2.set_xlim(0, s2.avg_net_spend.max() * 1.2)
+c2.set_title('RFM segments: average spend, rupees'); c2.xaxis.set_major_formatter(FuncFormatter(lambda x, _: f'{x/1000:.0f}k')); c2.set_xlim(0, s2.avg_net_spend.max() * 1.2)
 fig.tight_layout(); save(fig, '3_returns_rfm.png')
 
 # ------------------------------------------------------------------ 4. customers and cohorts
@@ -94,7 +94,7 @@ fig = plt.figure(figsize=(16, 6.6))
 a = fig.add_axes([0.05, 0.12, 0.17, 0.74]); b2 = fig.add_axes([0.29, 0.12, 0.17, 0.74]); c2 = fig.add_axes([0.56, 0.12, 0.40, 0.74])
 cs = city[city.city_code != 'Unknown'].sort_values('customers')
 bb = a.barh(cs.city_code.astype(str), cs.customers, color=[BLUE if c == cs.customers.max() else GREY for c in cs.customers]); lab(a, bb, lambda v: f'{v:.0f}', horizontal=True)
-a.set_title('Customers by city code'); a.set_xlim(0, 700)
+a.set_title('Customers by city code'); a.set_xlabel('customers'); a.set_ylabel('city code'); a.set_xlim(0, 700)
 x = np.arange(len(age)); b2.bar(x - 0.2, age.pct_customers, 0.4, color=BLUE, label='% of customers'); b2.bar(x + 0.2, age.pct_revenue, 0.4, color=ORANGE, label='% of net revenue')
 b2.set_xticks(x, age.age_band); b2.set_title('Age band (on 28 Feb 2014)'); b2.legend(frameon=False, fontsize=8, loc='upper right'); b2.set_ylim(0, 64)
 for i, (p, q) in enumerate(zip(age.pct_customers, age.pct_revenue)):
@@ -104,7 +104,7 @@ cp = cp[cp.index <= '2013-01-01']
 im = c2.imshow(cp.values, cmap='YlGnBu', aspect='auto', vmin=0, vmax=16)
 c2.set_xticks(range(cp.shape[1]), cp.columns); c2.set_yticks(range(0, len(cp), 3), [str(d)[:7] for d in cp.index[::3]])
 c2.set_title('Cohort retention: % of first-purchase cohort buying again in month n'); c2.set_xlabel('months since first purchase'); c2.spines[:].set_visible(False)
-fig.colorbar(im, ax=c2, fraction=0.03, pad=0.02)
+fig.colorbar(im, ax=c2, fraction=0.03, pad=0.02, label='% of cohort')
 save(fig, '4_customers_cohort.png')
 
 # ------------------------------------------------------------------ 5. guide checks
@@ -124,7 +124,7 @@ for i, r in enumerate(bad.itertuples()):
     yv = 0.915 - i * 0.063
     ax.add_patch(plt.Rectangle((0, yv - 0.045), 1, 0.058, color=LIGHT if i % 2 == 0 else 'white', transform=ax.transAxes))
     st = 'raw file' if 'raw' in r.status else 'DIFFERS'
-    txt = [r.id, (r.check_name[:62] + '...') if len(r.check_name) > 62 else r.check_name, f'{r.guide_value:g}', f'{r.live_clean:,.3f}'.rstrip('0').rstrip('.'),
+    txt = [r.id, (r.check_name[:66] + '...') if len(r.check_name) > 66 else r.check_name, f'{r.guide_value:g}', f'{r.live_clean:,.3f}'.rstrip('0').rstrip('.'),
            'n/a' if pd.isna(r.live_raw) else f'{r.live_raw:,.3f}'.rstrip('0').rstrip('.'), st]
     for t, x in zip(txt, xs): ax.text(x, yv, t, fontsize=8.5, color=ORANGE if (x == xs[-1] and st == 'raw file') else ('#C0392B' if (x == xs[-1]) else DARK), va='top')
 fig.text(0.03, 0.50, 'MATCH = the live value on the cleaned data lies inside the\nrounding of the number written in the guide.\n\nraw file = the guide number is reproduced only when the\n13 duplicate rows are left in.\n\nDIFFERS = neither version reproduces the guide number.', fontsize=10, color='#52606D', va='top')

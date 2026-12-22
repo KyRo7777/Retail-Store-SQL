@@ -10,7 +10,7 @@ A08,Duplicates,Exact duplicate rows removed,13,13.000,,MATCH,
 A09,Duplicates,Row count after dedup (guide section 5A),23040,23040.000,,MATCH,
 A10,Returns,Negative-qty rows,2177,2164.000,2177.000,DIFFERS (guide used the raw file),The guide counts the raw file; 13 duplicated rows were returns
 A11,Returns,Return rows that have a sale with the same transaction_id,2175,2162.000,2175.000,DIFFERS (guide used the raw file),"Guide row 3 says ""2,175 transaction_ids appear twice"". It is really the number of return rows that have a sale (2,177 - 2 orphans); see A12"
-A12,Returns,transaction_ids that appear in exactly 2 rows,2175,1953.000,1942.000,DIFFERS,"Guide wording is wrong: ids repeat 2, 3 or even 4 times (see A13 and A14), so ""appear twice"" does not hold"
+A12,Returns,transaction_ids that appear in exactly 2 rows,2175,1953.000,1942.000,DIFFERS,"Guide wording is wrong: ids repeat 2, 3 or even 4 times (see A13), so ""appear twice"" does not hold"
 A13,Returns,transaction_ids that appear in 3 or more rows (guide: none),0,104.000,115.000,DIFFERS,The guide implies an id is used at most twice (a sale and its return); several ids are reused by different sales
 A14,Returns,Orphan returns (return id with no positive row),2,2.000,2.000,MATCH,Both are February 2014 returns
 A15,Integrity,Tax rule violations: ABS(tax - 0.105*qty*rate) > 0.01,0,0.000,0.000,MATCH,
